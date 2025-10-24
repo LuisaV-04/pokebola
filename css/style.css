@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    background-color: rgb(177, 177, 177);
+    margin: 0;
+}
+
+.pokeball{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 400px;
+    background: #D4A192;
+    background: radial-gradient(circle, rgba(212, 161, 146, 1) 3%, rgba(255, 4, 0, 1) 56%, rgba(102, 61, 61, 1) 90%);
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.pokeball::after{
+    position: absolute;
+    content: '';
+    bottom: 0;
+    width: 100%;
+    height: 45%;
+    background-color: white;
+    border-top: 30px black solid;
+    box-shadow: inset 0px 0px 30px rgba(0, 0, 0, 0.5);
+}
+
+.fechadura{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+    z-index: 300;
+    border: 2px black solid;
+    margin-top: 10px;
+     box-shadow: inset 0px 0px 30px rgba(0, 0, 0, 0.5);
+}
+
+.fechadura::before{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border:  2px black solid;
+    border-radius: 50%;
+}
